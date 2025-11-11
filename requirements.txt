@@ -1,0 +1,13 @@
+# Core runtime
+python-dotenv==1.0.1
+tqdm==4.66.5
+pandas==2.2.3
+openai==1.45.0
+PyMuPDF==1.24.9  # for fitz PDF text extraction
+numpy==1.26.4
+
+# Excel file handling
+openpyxl==3.1.5
+
+# Logging, CLI, JSON, etc. (standard lib, but kept for clarity)
+requests>=2.32.3

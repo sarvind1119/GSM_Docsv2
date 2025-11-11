@@ -1,0 +1,9 @@
+Scoring constraints:
+- Only 20% of cases may be rated above 20 (Excellent).
+- At least 20% must be rated below 10 (Unsuitable).
+
+Recommendation guide:
+21–25  → Excellent → Full-fledged Case Study, Peer Review Publication
+16–20  → Good      → Requires minor editing, in-house publication
+11–15  → Fair      → Caselet or in-house publication
+≤10    → Unsuitable → Archive or major revision

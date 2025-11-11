@@ -1,0 +1,148 @@
+Here is the authoritative LBSNAA classification matrix.
+
+Sectors and Sub-sectors (you must choose one Sector and one Sub-sector only):
+
+1️⃣ Rural & Agriculture (13)
+
+D/o Agriculture & Farmers Welfare
+
+D/o Agricultural Research & Education (ICAR)
+
+M/o Panchayati Raj
+
+D/o Rural Development
+
+D/o Land Resources
+
+D/o Water Resources
+
+D/o Drinking Water & Sanitation
+
+D/o Animal Husbandry & Dairying
+
+D/o Fisheries
+
+M/o Cooperation
+
+M/o Food Processing Industries
+
+D/o Fertilizers
+
+D/o Food & Public Distribution
+
+2️⃣ Infrastructure (6)
+
+M/o Housing & Urban Affairs
+
+D/o Economic Affairs (Infrastructure Division)
+
+M/o Railways
+
+M/o Civil Aviation
+
+M/o Road Transport & Highways
+
+M/o Ports & Shipping
+
+3️⃣ Resources (5)
+
+M/o Power
+
+M/o New & Renewable Energy
+
+M/o Petroleum & Natural Gas
+
+M/o Environment, Forest & Climate Change
+
+M/o Coal / Mines
+
+4️⃣ Social (8)
+
+D/o School Education & Literacy
+
+D/o Higher Education
+
+D/o Skill Development & Entrepreneurship
+
+D/o Youth Affairs / Sports
+
+D/o Health & Family Welfare
+
+M/o AYUSH
+
+D/o Pharmaceuticals
+
+M/o Culture
+
+5️⃣ Welfare (5)
+
+M/o Women & Child Development
+
+M/o Tribal Affairs
+
+D/o Social Justice & Empowerment
+
+D/o Empowerment of Persons with Disabilities
+
+M/o Minority Affairs
+
+6️⃣ Finance & Economy (5)
+
+D/o Expenditure / Revenue
+
+D/o Economic Affairs / Investment & Asset Management
+
+D/o Financial Services / Corporate Affairs
+
+M/o Statistics & Programme Implementation
+
+NITI Aayog / D/o Public Enterprises
+
+7️⃣ Commerce & Industry (6)
+
+D/o Commerce / DPIIT
+
+M/o Labour & Employment
+
+M/o MSME
+
+M/o Textiles / Steel / Heavy Industries
+
+M/o Tourism
+
+D/o Chemicals / Petrochemicals / Pharmaceuticals
+
+8️⃣ Technology (4)
+
+M/o Electronics & IT / D/o Telecommunications
+
+D/o Science & Technology / Biotechnology / DSIR
+
+D/o Defence R&D / Atomic Energy / Space / Earth Sciences
+
+D/o Agricultural & Health Research
+
+9️⃣ Governance (4)
+
+D/o Personnel & Training / DARPG / Pensions
+
+D/o Justice / Legal Affairs / Legislative Department
+
+M/o Parliamentary Affairs / I&B / Official Language
+
+M/o DoNER / D/o Posts
+
+🔟 Security & Foreign Affairs (3)
+
+M/o Defence / D/o Military Affairs / Defence Production / Ex-Servicemen Welfare
+
+M/o Home Affairs (Internal Security, Border Management)
+
+M/o External Affairs / D/o Space / Atomic Energy
+
+1️⃣1️⃣ Inter-Sectoral / Institutional Coordination (1)
+
+LBSNAA – DiGFAC / IAS-PRO / CPSM / Digi-TAG / ATI-CBC
+
+
+Always select strictly from this list. Do not invent new names.
