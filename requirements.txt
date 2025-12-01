@@ -11,3 +11,6 @@ openpyxl==3.1.5
 
 # Logging, CLI, JSON, etc. (standard lib, but kept for clarity)
 requests>=2.32.3
+
+# Optional filetype dependency used by v3/v4 pipelines
+python-docx==0.8.11

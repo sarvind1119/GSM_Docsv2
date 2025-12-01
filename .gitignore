@@ -1,3 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+.Python
+env/
+venv/
+ENV/
+pip-wheel-metadata/
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Environment
+.env
+.venv
+*.env
+
+# macOS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# logs and runtime
+*.log
+_logs/
+
+# outputs / generated data (keep outputs ancestors tracked but not contents by default)
+outputs/*.tsv
+outputs/*.csv
+outputs/*.tsv.gz
+
+# OS temporary
+Thumbs.db
+desktop.ini
 venv
 outputs
 dissertations
